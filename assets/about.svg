@@ -10,8 +10,7 @@
 <text x="62" y="196" font-family="UnboundedU" font-size="44" fill="url(#brand)" letter-spacing="-1">I do the thinking.</text>
 <text x="64" y="252" font-family="InterI" font-size="20" fill="#9ca3af">I learned software the classic way: algorithms, OOP, databases, C#. That foundation</text>
 <text x="64" y="282" font-family="InterI" font-size="20" fill="#9ca3af">is what lets me steer AI instead of following it. Architecture, code review and</text>
-<text x="64" y="312" font-family="InterI" font-size="20" fill="#9ca3af">production quality stay human, and the result is a small studio that ships like a whole</text>
-<text x="64" y="342" font-family="InterI" font-size="20" fill="#9ca3af">team.</text>
+<text x="64" y="312" font-family="InterI" font-size="20" fill="#9ca3af">production quality stay human, so one engineer can ship like a whole team.</text>
 <g transform="translate(905 196) rotate(-5)">
 <text x="0" y="0" font-family="CaveatC" font-size="30" fill="#c084fc">fundamentals first,</text>
 <text x="40" y="32" font-family="CaveatC" font-size="30" fill="#c084fc">always</text>

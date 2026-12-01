@@ -1,4 +1,4 @@
-// Builds all profile SVGs in STCH Studio style. usage: node build.js <outDir>
+// Builds all profile SVGs. usage: node build.js <outDir>
 const fs = require('fs');
 const path = require('path');
 const opentype = require('opentype.js');
@@ -80,7 +80,7 @@ function header() {
   s.add(`<g clip-path="url(#c)"><rect width="1200" height="420" fill="#050507"/><rect width="1200" height="420" fill="url(#grid)"/>
 <ellipse class="d1" cx="930" cy="120" rx="420" ry="260" fill="url(#g1)"/><ellipse class="d2" cx="1120" cy="380" rx="320" ry="200" fill="url(#g2)"/><ellipse class="d2" cx="700" cy="-40" rx="300" ry="160" fill="url(#g3)"/>
 <rect width="1200" height="420" filter="url(#grain)"/>`);
-  s.text('S', 'SOFTWARE ENGINEER  ·  FOUNDER OF STCH STUDIO', 72, 96, 15, { fill: GRAY, ls: 3 });
+  s.text('S', 'SOFTWARE ENGINEER', 72, 96, 15, { fill: GRAY, ls: 3 });
   s.text('U', 'Radek Stach', 68, 196, 76, { fill: WHITE, ls: -2 });
   s.text('U', 'Websites, apps & AI automation.', 72, 268, 30, { fill: WHITE, ls: -.5 });
   s.text('U', 'Built fast. Built properly.', 72, 314, 30, { fill: 'url(#brand)', ls: -.5 });
@@ -101,7 +101,7 @@ function about() {
   s.text('S', 'HOW I WORK', 64, 74, 15, { fill: GRAY, ls: 3 });
   s.text('U', 'AI does the typing.', 62, 140, 44, { fill: WHITE, ls: -1 });
   s.text('U', 'I do the thinking.', 62, 196, 44, { fill: 'url(#brand)', ls: -1 });
-  s.para('I', 'I learned software the classic way: algorithms, OOP, databases, C#. That foundation is what lets me steer AI instead of following it. Architecture, code review and production quality stay human, and the result is a small studio that ships like a whole team.', 64, 252, 20, 800, 30, GRAY);
+  s.para('I', 'I learned software the classic way: algorithms, OOP, databases, C#. That foundation is what lets me steer AI instead of following it. Architecture, code review and production quality stay human, so one engineer can ship like a whole team.', 64, 252, 20, 800, 30, GRAY);
   s.add(`<g transform="translate(905 196) rotate(-5)">`);
   s.text('C', 'fundamentals first,', 0, 0, 30, { fill: '#c084fc' });
   s.text('C', 'always', 40, 32, 30, { fill: '#c084fc' });
@@ -118,7 +118,7 @@ const ICONS = {
 function services() {
   const s = new Svg(1200, 380);
   const items = [
-    ['01', 'web', BRAND[0], ['Websites you', 'run yourself'], 'Every site ships with our own admin, mySTCH. One password, no monthly fees, edits in a few clicks without calling a developer.'],
+    ['01', 'web', BRAND[0], ['Websites you', 'run yourself'], 'Every site ships with its own admin. One password, no monthly fees, edits in a few clicks without calling a developer.'],
     ['02', 'app', BRAND[1], ['Custom apps', ''], 'Systems built around how a company actually works, replacing the usual mix of Excel, WhatsApp and paper folders.'],
     ['03', 'ai', BRAND[2], ['AI on the', 'routine work'], 'Assistants that read invoices, sort email, pull what matters out of an enquiry and draft the reply for you to approve.'],
   ];
@@ -253,7 +253,7 @@ function contact() {
   s.add(`<g clip-path="url(#cc)"><rect width="1200" height="300" fill="#050507"/><rect width="1200" height="300" fill="url(#grid)"/><ellipse class="d1" cx="300" cy="300" rx="420" ry="220" fill="url(#gc1)"/><ellipse class="d2" cx="1000" cy="0" rx="360" ry="200" fill="url(#gc2)"/><rect width="1200" height="300" filter="url(#grain)"/></g><rect x=".5" y=".5" width="1199" height="299" rx="27.5" fill="none" stroke="#fff" stroke-opacity=".08"/>`);
   s.text('S', 'GOT SOMETHING THAT SHOULD RUN ITSELF?', 600, 88, 15, { fill: GRAY, ls: 3, anchor: 'middle' });
   s.text('U', 'Let’s build it.', 600, 160, 56, { fill: 'url(#brand)', ls: -1.5, anchor: 'middle' });
-  const label = 'stchstudio.cz';
+  const label = 'github.com/Radekkstach';
   const w = measure('S', label, 18) + 84;
   s.add(`<rect x="${600 - w / 2}" y="196" width="${w}" height="52" rx="26" fill="${WHITE}"/>`);
   s.text('S', label, 600 - w / 2 + 28, 228, 18, { fill: '#050507' });

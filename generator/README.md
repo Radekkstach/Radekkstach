@@ -1,6 +1,6 @@
 # Profile graphics generator
 
-Builds every SVG in `assets/` in the STCH Studio style, with fonts subset and embedded so they render on GitHub.
+Builds every SVG in `assets/`, with fonts subset and embedded so they render on GitHub.
 
 ```bash
 cd generator

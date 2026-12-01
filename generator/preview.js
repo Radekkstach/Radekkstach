@@ -34,7 +34,7 @@ md = md.replace(/https:\/\/raw\.githubusercontent\.com\/Radekkstach\/Radekkstach
 </style></head><body><div class="wrap">
 <aside><img src="https://avatars.githubusercontent.com/u/97514874?v=4">
 <h1>Radek Stach</h1><div class="login">Radekkstach</div>
-<div class="meta">📍 Třebíč<br>🔗 <a href="https://stchstudio.cz/">stchstudio.cz</a><br>👥 6 followers · 6 following</div></aside>
+<div class="meta">📍 Třebíč<br>👥 6 followers · 6 following</div></aside>
 <main><div class="box"><div class="file">Radekkstach / README.md</div>
 <article class="markdown-body">${body}</article></div></main></div></body></html>`;
   fs.writeFileSync(out, html);
